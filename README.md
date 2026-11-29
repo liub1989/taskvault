@@ -81,7 +81,7 @@ A selected applicant who already supplied a PR moves directly from `open` to `su
 
 The contributor received exactly **10,000,000 ugnot**: **2,371,400 → 12,371,400 ugnot** across the approval transaction. Its own application/submission fees and storage charges were paid before that comparison. The realm's native bank balance and tracked escrow both equal **18,000,000 ugnot**. Total deposits are 28 GNOT = 18 locked + 10 paid + 0 refunded.
 
-**Demo disclosure:** both encrypted testnet wallets are operated by the project author. This proves real chain execution and transfers; it is seeded activity. The supplied GitHub repository and PR #1 return HTTP 404 from this environment, and no GitHub credentials are connected. The PR URL is the maintainer-specified submission reference, explicitly marked publication pending in the on-chain notes. All implemented code and tests are included locally; public GitHub publication remains outstanding.
+**Demo disclosure:** both encrypted testnet wallets are operated by the project author to prove real chain execution and GNOT transfers on `onyx-1`. The public open-source repository is live at `https://github.com/liub1989/taskvault`; Bounty #1's on-chain PR URL (`https://github.com/liub1989/taskvault/pull/1`) was a seeded reference recorded during the initial walkthrough before repository publication. No independent external contributor adoption is claimed.
 
 ### Live transaction walkthrough
 

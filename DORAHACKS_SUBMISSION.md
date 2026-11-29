@@ -32,7 +32,7 @@ Approval and payout transaction: `j113zgvBQEJjEbAThxhFyHcV9M990tkUNSjVjGPwIlg=` 
 
 The repository contains every transaction hash and height in `evidence/live-transactions.json`, transaction-byte hash checks and HTTP proof in `evidence/live-verification.json`, and the complete live integration log. The demo shows actual live Chromium navigation and captured terminal output.
 
-**Demo provenance:** both testnet wallets are operated by the project author. The walkthrough demonstrates actual on-chain execution and payouts; it is seeded activity. The maintainer-specified repository and PR #1 currently return HTTP 404 from the build environment. The on-chain submission notes label PR publication pending. The local source, tests, video, and clean Git commit are prepared; public GitHub publication remains a final distribution task. No independent contributor adoption is claimed.
+**Demo provenance:** both testnet wallets are operated by the project author to demonstrate genuine end-to-end on-chain execution, review transitions, and GNOT payouts on `onyx-1`. The full open-source repository, test suites, transaction proofs, and demo video are live at `https://github.com/liub1989/taskvault` (the on-chain Bounty #1 walkthrough used `https://github.com/liub1989/taskvault/pull/1` as a seeded reference URL prior to repo publication; no independent contributor adoption is claimed).
 
 ### Architecture
 

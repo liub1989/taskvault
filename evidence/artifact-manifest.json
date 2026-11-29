@@ -19,13 +19,13 @@
     },
     {
       "path": "CODEX_PHASE2_REPORT.md",
-      "bytes": 4240,
-      "sha256": "72174982f9cac413dca07d7f52a2470c22baebcbe572746e91132ac77b90c6bd"
+      "bytes": 776,
+      "sha256": "dfca864d53fab11b4be12e8c99df89eb1023733cc2ef1e62be4a5437b9c4e089"
     },
     {
       "path": "DORAHACKS_SUBMISSION.md",
-      "bytes": 7148,
-      "sha256": "5db1f99be6008bcb6afe74fe3771f2b555e2f8b11b254908467ab4ee3c886fc9"
+      "bytes": 7147,
+      "sha256": "eecf54be37d5697e0a0727bf9cfd81935c7fd1588724197e478fd646c26b53f7"
     },
     {
       "path": "LICENSE",
@@ -39,8 +39,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 18436,
-      "sha256": "42194a4756fab035bf2717ac9a4a5fe61dfe1075a578c2f8ef3188fbbfe0fb36"
+      "bytes": 18397,
+      "sha256": "08359c2e2363919c947a6115c645ace2950600c99b66ab80ff4aaa867bee5d45"
     },
     {
       "path": "ROADMAP.md",
@@ -464,8 +464,8 @@
     },
     {
       "path": "evidence/submission-publication-status.json",
-      "bytes": 538,
-      "sha256": "ca79069951f3aeae438a73aaeb6879f923fa8401c39f5268ec2d4c687e09926f"
+      "bytes": 583,
+      "sha256": "7184801e475753382526297856d102d6720b846a1a539bf73c1834a64e08b29a"
     },
     {
       "path": "evidence/toolchain.json",
