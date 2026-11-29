@@ -1,0 +1,130 @@
+{
+  "requests": [
+    {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "initialize",
+      "params": {}
+    },
+    {
+      "jsonrpc": "2.0",
+      "method": "notifications/initialized"
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "tools/call",
+      "params": {
+        "name": "taskvault_search",
+        "arguments": {
+          "tag": "go"
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "method": "tools/call",
+      "params": {
+        "name": "taskvault_bounty",
+        "arguments": {
+          "id": "1"
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "method": "tools/call",
+      "params": {
+        "name": "taskvault_render",
+        "arguments": {
+          "path": "leaderboard"
+        }
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 5,
+      "method": "tools/call",
+      "params": {
+        "name": "taskvault_call_command",
+        "arguments": {
+          "fn": "ApplyOrSubmit",
+          "args": [
+            "2",
+            "",
+            "I will build retry-safe webhook delivery."
+          ],
+          "key": "taskvault-contributor"
+        }
+      }
+    }
+  ],
+  "responses": [
+    {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": {
+        "protocolVersion": "2024-11-05",
+        "capabilities": {
+          "tools": {}
+        },
+        "serverInfo": {
+          "name": "taskvault-mcp",
+          "version": "0.1.0"
+        },
+        "instructions": "Read on-chain TaskVault bounties and generate unsigned gnokey commands. Amounts and IDs are decimal strings. This server does not access wallets or broadcast transactions."
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"items\": [\n    {\n      \"id\": \"3\",\n      \"title\": \"Build Onyx Testnet Indexer Snapshot Export for Contributor Analytics\",\n      \"repo\": \"https://github.com/liub1989/taskvault\",\n      \"issue\": \"https://github.com/liub1989/taskvault/blob/main/ROADMAP.md#indexer-snapshot-export\",\n      \"tags\": \"indexer,analytics,go\",\n      \"difficulty\": \"advanced\",\n      \"deadline_height\": \"1695075\",\n      \"status\": \"open\",\n      \"owner\": \"g17c2963j3y2w0rg77wslrakf4updw6qr2paerff\",\n      \"assigned\": \"\",\n      \"winner\": \"\",\n      \"escrow_ugnot\": \"6000000\",\n      \"funded_ugnot\": \"6000000\",\n      \"revision\": \"\",\n      \"applicants\": []\n    }\n  ],\n  \"next_after\": \"3\"\n}"
+          }
+        ]
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"id\": \"1\",\n  \"title\": \"Ship TaskVault MCP live realm integration and judge walkthrough\",\n  \"repo\": \"https://github.com/liub1989/taskvault\",\n  \"issue\": \"https://github.com/liub1989/taskvault#live-deployment\",\n  \"tags\": \"mcp,nodejs,testing\",\n  \"difficulty\": \"intermediate\",\n  \"deadline_height\": \"1695075\",\n  \"status\": \"paid\",\n  \"owner\": \"g17c2963j3y2w0rg77wslrakf4updw6qr2paerff\",\n  \"assigned\": \"g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu\",\n  \"winner\": \"g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu\",\n  \"escrow_ugnot\": \"0\",\n  \"funded_ugnot\": \"10000000\",\n  \"revision\": \"Please assert the paid-state escrow is zero, preserve ugnot values as decimal strings, cover tag-filtered open search, and prove generated commands use broadcast=false before merging.\",\n  \"applicants\": [\n    {\n      \"address\": \"g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu\",\n      \"pr\": \"https://github.com/liub1989/taskvault/pull/1\",\n      \"note\": \"Addressed review: exact ugnot strings, zero-escrow paid state, tag-filter coverage, and unsigned command assertions. Local source and live test evidence are included in the submission pack; PR publication remains pending.\"\n    }\n  ]\n}"
+          }
+        ]
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "# TaskVault\n\n**Open source. Clear milestones. On-chain rewards.**\n\n[Bounties](/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:) \u00b7 [Leaderboard](/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:leaderboard) \u00b7 [Create bounty](/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault$help&func=CreateBounty)\n\n---\n\n## Builders who ship\n\nRanked by completed milestones, then total GNOT earned. Ratings are maintainer feedback, and each rating comes from a paid milestone.\n\n| Rank | Contributor | Completed | Earned | Streak | Rating |\n| ---: | :--- | ---: | ---: | ---: | ---: |\n| 1 | [g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu](/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:u/g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu) | 1 | 10.000000 GNOT | 1 | 5.0 / 5 |\n"
+          }
+        ]
+      }
+    },
+    {
+      "jsonrpc": "2.0",
+      "id": 5,
+      "result": {
+        "content": [
+          {
+            "type": "text",
+            "text": "{\n  \"command\": \"gnokey 'maketx' 'call' '-broadcast=false' '-chainid' 'onyx-1' '-remote' 'https://rpc.onyx.testnets.gno.land/' '-home' \\\"$HOME\\\"/'.gnokey_taskvault' '-pkgpath' 'gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault' '-func' 'ApplyOrSubmit' '-gas-wanted' '10000000' '-gas-fee' '1000000ugnot' '-max-deposit' '10000000ugnot' '-args' '2' '-args' '' '-args' 'I will build retry-safe webhook delivery.' 'taskvault-contributor'\",\n  \"argv\": [\n    \"gnokey\",\n    \"maketx\",\n    \"call\",\n    \"-broadcast=false\",\n    \"-chainid\",\n    \"onyx-1\",\n    \"-remote\",\n    \"https://rpc.onyx.testnets.gno.land/\",\n    \"-home\",\n    \"~/.gnokey_taskvault\",\n    \"-pkgpath\",\n    \"gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault\",\n    \"-func\",\n    \"ApplyOrSubmit\",\n    \"-gas-wanted\",\n    \"10000000\",\n    \"-gas-fee\",\n    \"1000000ugnot\",\n    \"-max-deposit\",\n    \"10000000ugnot\",\n    \"-args\",\n    \"2\",\n    \"-args\",\n    \"\",\n    \"-args\",\n    \"I will build retry-safe webhook delivery.\",\n    \"taskvault-contributor\"\n  ],\n  \"mode\": \"unsigned\",\n  \"function\": \"ApplyOrSubmit\",\n  \"argumentNames\": [\n    \"id\",\n    \"prURL\",\n    \"note\"\n  ],\n  \"send_ugnot\": \"0\"\n}"
+          }
+        ]
+      }
+    }
+  ],
+  "pass": true
+}
