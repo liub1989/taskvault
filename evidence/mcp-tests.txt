@@ -1,0 +1,80 @@
+
+> taskvault-mcp@0.1.0 test
+> node --test test/*.test.mjs
+
+TAP version 13
+# Subtest: RPC round trip: qrender colon input, qeval dot input, exact integers and filters
+ok 1 - RPC round trip: qrender colon input, qeval dot input, exact integers and filters
+  ---
+  duration_ms: 92.84549
+  type: 'test'
+  ...
+# Subtest: typed string decoding handles Go escapes without changing literal backslashes
+ok 2 - typed string decoding handles Go escapes without changing literal backslashes
+  ---
+  duration_ms: 0.709727
+  type: 'test'
+  ...
+# Subtest: RPC reports ABCI, JSON-RPC, HTTP and malformed response errors
+ok 3 - RPC reports ABCI, JSON-RPC, HTTP and malformed response errors
+  ---
+  duration_ms: 1.84298
+  type: 'test'
+  ...
+# Subtest: client rejects expression injection and lossy integers before any network request
+ok 4 - client rejects expression injection and lossy integers before any network request
+  ---
+  duration_ms: 5.091016
+  type: 'test'
+  ...
+# Subtest: command builder covers all public actions and never enables broadcast
+ok 5 - command builder covers all public actions and never enables broadcast
+  ---
+  duration_ms: 5.279418
+  type: 'test'
+  ...
+# Subtest: shell command preserves quotes, command substitution, and newlines as inert arguments
+ok 6 - shell command preserves quotes, command substitution, and newlines as inert arguments
+  ---
+  duration_ms: 27.063654
+  type: 'test'
+  ...
+# Subtest: MCP initialize, discover tools and ping
+ok 7 - MCP initialize, discover tools and ping
+  ---
+  duration_ms: 2.031182
+  type: 'test'
+  ...
+# Subtest: MCP invokes client and returns useful errors
+ok 8 - MCP invokes client and returns useful errors
+  ---
+  duration_ms: 1.372175
+  type: 'test'
+  ...
+# Subtest: MCP stdio emits one JSON line per request and ignores notifications
+ok 9 - MCP stdio emits one JSON line per request and ignores notifications
+  ---
+  duration_ms: 48.369006
+  type: 'test'
+  ...
+# Subtest: CLI runs as an executable and rejects unsafe command inputs
+ok 10 - CLI runs as an executable and rejects unsafe command inputs
+  ---
+  duration_ms: 82.138615
+  type: 'test'
+  ...
+# Subtest: installed CLI and MCP symlink entry points execute
+ok 11 - installed CLI and MCP symlink entry points execute
+  ---
+  duration_ms: 87.100148
+  type: 'test'
+  ...
+1..11
+# tests 11
+# suites 0
+# pass 11
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 631.939079

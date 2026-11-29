@@ -1,0 +1,74 @@
+{
+  "captured_at": "2026-11-29T07:59:13Z",
+  "browser": "Chromium 148.0.7778.0",
+  "viewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "duration_target_seconds": 82,
+  "recorded_seconds": 82.021,
+  "scenes": [
+    {
+      "scene": "Title",
+      "start_seconds": 0.0,
+      "live_url": null
+    },
+    {
+      "scene": "Live dashboard",
+      "start_seconds": 6.002,
+      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault"
+    },
+    {
+      "scene": "Paid lifecycle",
+      "start_seconds": 18.005,
+      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:bounty/1"
+    },
+    {
+      "scene": "Open funded bounty",
+      "start_seconds": 33.006,
+      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:bounty/2"
+    },
+    {
+      "scene": "Live txlink form",
+      "start_seconds": 43.007,
+      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault$help&func=ApplyOrSubmit&id=2"
+    },
+    {
+      "scene": "Leaderboard",
+      "start_seconds": 48.011,
+      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:leaderboard"
+    },
+    {
+      "scene": "Contributor profile",
+      "start_seconds": 55.012,
+      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:u/g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu"
+    },
+    {
+      "scene": "Real test and live CLI outputs",
+      "start_seconds": 63.017,
+      "live_url": null
+    },
+    {
+      "scene": "Closing links",
+      "start_seconds": 75.019,
+      "live_url": null
+    }
+  ],
+  "realm_tests_passed": 19,
+  "live_tests_passed": 14,
+  "cli_stats": {
+    "escrow_ugnot": "18000000",
+    "bank_balance_ugnot": "18000000",
+    "deposited_ugnot": "28000000",
+    "paid_ugnot": "10000000",
+    "refunded_ugnot": "0",
+    "completed": "1",
+    "bounties": "3"
+  },
+  "cli_stats_sha256": "0f0d281625f388e58cb6e9e8372afcec18e888aa2658ec8084d4d2a9ca885919",
+  "realm_test_log_sha256": "bdcf779199045c1342eec689d1fd7b4fe2e4f994a4c3d6a46b54c735651aa655",
+  "live_test_log_sha256": "71d19d66e1226e17a939cd7d92d82ce61d9ceeb35388dd211a71e6df88bbfd83",
+  "video_bytes": 2595882,
+  "video_sha256": "0d7b1872dc753b85df30828b006321c189f6b29f234b9ee98396156d748eaba5",
+  "editorial_notes": "Title/closing and terminal cards are rendered HTML; terminal output is captured from real commands. Browser sections navigate the actual HTTPS site at 90% zoom with editorial bottom captions. No on-chain values are replaced. No narration or soundtrack. Both demo wallets are project-operated; public GitHub publication is pending."
+}

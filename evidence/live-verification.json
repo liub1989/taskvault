@@ -1,0 +1,409 @@
+{
+  "checked_at": "2026-11-29T07:54:07.477Z",
+  "chain_id": "onyx-1",
+  "realm": "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault",
+  "package_metadata": {
+    "path": "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault",
+    "status": "live",
+    "creator": "g17c2963j3y2w0rg77wslrakf4updw6qr2paerff",
+    "height": 1494983,
+    "max_deposit": "90000000ugnot"
+  },
+  "transactions": [
+    {
+      "label": "deployment",
+      "height": "1494983",
+      "hash_base64": "cczuKor4R0Y3v11WUq/suemxWrnZpWCy/0Jw+DALy4A=",
+      "transaction_index": 0,
+      "block_hash_base64": "kdrJnu9u2z2z5dy76N3lEiP9EarIjJqI112LbPgKdGg=",
+      "block_time": "2026-11-29T07:43:54.398814157Z",
+      "transaction_bytes_sha256_match": true,
+      "deliver_error": null,
+      "events": [],
+      "gas_used": "30026883",
+      "block_url": "https://rpc.onyx.testnets.gno.land:443/block?height=1494983",
+      "results_url": "https://rpc.onyx.testnets.gno.land:443/block_results?height=1494983"
+    },
+    {
+      "label": "fund-contributor",
+      "height": "1495076",
+      "hash_base64": "ald64VirN5BykfB3JHr0uIEff+iU6niW+1ageTBeSgk=",
+      "transaction_index": 0,
+      "block_hash_base64": "MsHmonc8hHuEKIun7fVyF2WhtU1j4t56tcLwod833Ek=",
+      "block_time": "2026-11-29T07:49:21.782431956Z",
+      "transaction_bytes_sha256_match": true,
+      "deliver_error": null,
+      "events": [
+        {
+          "@type": "/bank.TransferEvent",
+          "from": "g17c2963j3y2w0rg77wslrakf4updw6qr2paerff",
+          "to": "g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu",
+          "coins": "3000000ugnot"
+        }
+      ],
+      "gas_used": "1238010",
+      "block_url": "https://rpc.onyx.testnets.gno.land:443/block?height=1495076",
+      "results_url": "https://rpc.onyx.testnets.gno.land:443/block_results?height=1495076"
+    },
+    {
+      "label": "bounty-1-create",
+      "height": "1495077",
+      "hash_base64": "2g8u9mPoRi350LQpt2Y0fVhahXrHRiXIt1SuicEFyqY=",
+      "transaction_index": 0,
+      "block_hash_base64": "EGK2+LWx55yrz/reYsG3uFh7fbxPVpv8fV0SsM3U+UQ=",
+      "block_time": "2026-11-29T07:49:25.089833423Z",
+      "transaction_bytes_sha256_match": true,
+      "deliver_error": null,
+      "events": [
+        {
+          "@type": "/bank.TransferEvent",
+          "from": "g17c2963j3y2w0rg77wslrakf4updw6qr2paerff",
+          "to": "g10hzh948735edjrz0yyz257qgmymee07chjpxg7",
+          "coins": "8000000ugnot"
+        },
+        {
+          "@type": "/tm.StorageDepositEvent",
+          "bytes_delta": "4978",
+          "fee_delta": "497800ugnot",
+          "pkg_path": "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault"
+        }
+      ],
+      "gas_used": "8575967",
+      "block_url": "https://rpc.onyx.testnets.gno.land:443/block?height=1495077",
+      "results_url": "https://rpc.onyx.testnets.gno.land:443/block_results?height=1495077"
+    },
+    {
+      "label": "bounty-1-top-up",
+      "height": "1495078",
+      "hash_base64": "z7KpLmFpa9xIfTN0ZTd+euZf4F8O6uo59H/EkzkXcZo=",
+      "transaction_index": 0,
+      "block_hash_base64": "bDC+saqEa7uzPuII1FmmZcL4sEm2PeIlonY6siPgrYo=",
+      "block_time": "2026-11-29T07:49:28.412429850Z",
+      "transaction_bytes_sha256_match": true,
+      "deliver_error": null,
+      "events": [
+        {
+          "@type": "/bank.TransferEvent",
+          "from": "g17c2963j3y2w0rg77wslrakf4updw6qr2paerff",
+          "to": "g10hzh948735edjrz0yyz257qgmymee07chjpxg7",
+          "coins": "2000000ugnot"
+        },
+        {
+          "@type": "/tm.StorageDepositEvent",
+          "bytes_delta": "20",
+          "fee_delta": "2000ugnot",
+          "pkg_path": "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault"
+        }
+      ],
+      "gas_used": "5713646",
+      "block_url": "https://rpc.onyx.testnets.gno.land:443/block?height=1495078",
+      "results_url": "https://rpc.onyx.testnets.gno.land:443/block_results?height=1495078"
+    },
+    {
+      "label": "bounty-1-apply",
+      "height": "1495079",
+      "hash_base64": "soxRaqWfDIBh+URRVGmcDjoL36bqH9tE1e3WHGeLYg8=",
+      "transaction_index": 0,
+      "block_hash_base64": "IsLr6NqKV0dqtCyBGyEnEEc+vTxJCQHOw4O55+JRnx0=",
+      "block_time": "2026-11-29T07:49:31.873892153Z",
+      "transaction_bytes_sha256_match": true,
+      "deliver_error": null,
+      "events": [
+        {
+          "@type": "/tm.StorageDepositEvent",
+          "bytes_delta": "3152",
+          "fee_delta": "315200ugnot",
+          "pkg_path": "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault"
+        }
+      ],
+      "gas_used": "6023401",
+      "block_url": "https://rpc.onyx.testnets.gno.land:443/block?height=1495079",
+      "results_url": "https://rpc.onyx.testnets.gno.land:443/block_results?height=1495079"
+    },
+    {
+      "label": "bounty-1-assign",
+      "height": "1495080",
+      "hash_base64": "HidapJqyVPX29WB1q/xH3w7ow/DiaX4lQYTX9TybwTw=",
+      "transaction_index": 0,
+      "block_hash_base64": "cRZcjKtdtYUun5hPiX5vxMWDSHHzQjbJ1GL0wttGnu0=",
+      "block_time": "2026-11-29T07:49:35.145403663Z",
+      "transaction_bytes_sha256_match": true,
+      "deliver_error": null,
+      "events": [
+        {
+          "@type": "/tm.StorageDepositEvent",
+          "bytes_delta": "72",
+          "fee_delta": "7200ugnot",
+          "pkg_path": "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault"
+        }
+      ],
+      "gas_used": "6236251",
+      "block_url": "https://rpc.onyx.testnets.gno.land:443/block?height=1495080",
+      "results_url": "https://rpc.onyx.testnets.gno.land:443/block_results?height=1495080"
+    },
+    {
+      "label": "bounty-1-submit",
+      "height": "1495081",
+      "hash_base64": "tqnFqnadtPFQ0emwVDe/g+e85TdoxjCepNXu6SUlYtQ=",
+      "transaction_index": 0,
+      "block_hash_base64": "8PmRsADSRyY7gUBRm+61ZnPO7cSVFx1qWW4AQQRzros=",
+      "block_time": "2026-11-29T07:49:38.468198507Z",
+      "transaction_bytes_sha256_match": true,
+      "deliver_error": null,
+      "events": [
+        {
+          "@type": "/tm.StorageDepositEvent",
+          "bytes_delta": "90",
+          "fee_delta": "9000ugnot",
+          "pkg_path": "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault"
+        }
+      ],
+      "gas_used": "8123435",
+      "block_url": "https://rpc.onyx.testnets.gno.land:443/block?height=1495081",
+      "results_url": "https://rpc.onyx.testnets.gno.land:443/block_results?height=1495081"
+    },
+    {
+      "label": "bounty-1-request-revision",
+      "height": "1495082",
+      "hash_base64": "osqAUHnLYl4jUo/jDIxacSEwBCRkp6eOq9bbEGINxVY=",
+      "transaction_index": 0,
+      "block_hash_base64": "6V1W4qOcxtZIKBhOxBPTe+MPTdWP4x5tIHvHtnJagqQ=",
+      "block_time": "2026-11-29T07:49:41.883385752Z",
+      "transaction_bytes_sha256_match": true,
+      "deliver_error": null,
+      "events": [
+        {
+          "@type": "/tm.StorageDepositEvent",
+          "bytes_delta": "209",
+          "fee_delta": "20900ugnot",
+          "pkg_path": "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault"
+        }
+      ],
+      "gas_used": "6199301",
+      "block_url": "https://rpc.onyx.testnets.gno.land:443/block?height=1495082",
+      "results_url": "https://rpc.onyx.testnets.gno.land:443/block_results?height=1495082"
+    },
+    {
+      "label": "bounty-1-resubmit",
+      "height": "1495083",
+      "hash_base64": "9XGRc6Q0oKpX23X6WP8fZwrZvdsiYvmPye4eCszrZpQ=",
+      "transaction_index": 0,
+      "block_hash_base64": "InAdOVJz1mugWtWRI4l/avDD0hKZLMcFmOyytG4A4wE=",
+      "block_time": "2026-11-29T07:49:45.548836032Z",
+      "transaction_bytes_sha256_match": true,
+      "deliver_error": null,
+      "events": [
+        {
+          "@type": "/tm.StorageDepositEvent",
+          "bytes_delta": "44",
+          "fee_delta": "4400ugnot",
+          "pkg_path": "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault"
+        }
+      ],
+      "gas_used": "8193146",
+      "block_url": "https://rpc.onyx.testnets.gno.land:443/block?height=1495083",
+      "results_url": "https://rpc.onyx.testnets.gno.land:443/block_results?height=1495083"
+    },
+    {
+      "label": "bounty-1-approve-payout",
+      "height": "1495084",
+      "hash_base64": "j113zgvBQEJjEbAThxhFyHcV9M990tkUNSjVjGPwIlg=",
+      "transaction_index": 1,
+      "block_hash_base64": "MwnpnLrOFItDONV+Smb6NfK8ITNgrYVGJB03cI7EvJ8=",
+      "block_time": "2026-11-29T07:49:48.922062985Z",
+      "transaction_bytes_sha256_match": true,
+      "deliver_error": null,
+      "events": [
+        {
+          "@type": "/bank.TransferEvent",
+          "from": "g10hzh948735edjrz0yyz257qgmymee07chjpxg7",
+          "to": "g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu",
+          "coins": "10000000ugnot"
+        },
+        {
+          "@type": "/tm.StorageDepositEvent",
+          "bytes_delta": "2920",
+          "fee_delta": "292000ugnot",
+          "pkg_path": "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault"
+        }
+      ],
+      "gas_used": "8635222",
+      "block_url": "https://rpc.onyx.testnets.gno.land:443/block?height=1495084",
+      "results_url": "https://rpc.onyx.testnets.gno.land:443/block_results?height=1495084"
+    },
+    {
+      "label": "bounty-2-create",
+      "height": "1495116",
+      "hash_base64": "n5TlZJCSCHjIM0OiVIk/9U+dV8ddY/mjG+BsxzVUO7s=",
+      "transaction_index": 0,
+      "block_hash_base64": "G0Acc90mvER0Wd03q6Ff/3tqbg2VL3QEUNvRLXWyZ4o=",
+      "block_time": "2026-11-29T07:51:43.349904400Z",
+      "transaction_bytes_sha256_match": true,
+      "deliver_error": null,
+      "events": [
+        {
+          "@type": "/bank.TransferEvent",
+          "from": "g17c2963j3y2w0rg77wslrakf4updw6qr2paerff",
+          "to": "g10hzh948735edjrz0yyz257qgmymee07chjpxg7",
+          "coins": "12000000ugnot"
+        },
+        {
+          "@type": "/tm.StorageDepositEvent",
+          "bytes_delta": "8002",
+          "fee_delta": "800200ugnot",
+          "pkg_path": "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault"
+        }
+      ],
+      "gas_used": "9846255",
+      "block_url": "https://rpc.onyx.testnets.gno.land:443/block?height=1495116",
+      "results_url": "https://rpc.onyx.testnets.gno.land:443/block_results?height=1495116"
+    },
+    {
+      "label": "bounty-3-create",
+      "height": "1495134",
+      "hash_base64": "n1O1na10RclEhbFDjU9ZemfWjO6mbTAz6SPInVmimbM=",
+      "transaction_index": 0,
+      "block_hash_base64": "2tdfpgzYSlhPAtvyFtKn1bUo+N/OJkXpel4yEA9cWg8=",
+      "block_time": "2026-11-29T07:52:43.900693358Z",
+      "transaction_bytes_sha256_match": true,
+      "deliver_error": null,
+      "events": [
+        {
+          "@type": "/bank.TransferEvent",
+          "from": "g17c2963j3y2w0rg77wslrakf4updw6qr2paerff",
+          "to": "g10hzh948735edjrz0yyz257qgmymee07chjpxg7",
+          "coins": "6000000ugnot"
+        },
+        {
+          "@type": "/tm.StorageDepositEvent",
+          "bytes_delta": "8020",
+          "fee_delta": "802000ugnot",
+          "pkg_path": "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault"
+        }
+      ],
+      "gas_used": "11427286",
+      "block_url": "https://rpc.onyx.testnets.gno.land:443/block?height=1495134",
+      "results_url": "https://rpc.onyx.testnets.gno.land:443/block_results?height=1495134"
+    }
+  ],
+  "stats": {
+    "escrow_ugnot": "18000000",
+    "bank_balance_ugnot": "18000000",
+    "deposited_ugnot": "28000000",
+    "paid_ugnot": "10000000",
+    "refunded_ugnot": "0",
+    "completed": "1",
+    "bounties": "3"
+  },
+  "payout_delta_ugnot": "10000000",
+  "pages": [
+    {
+      "name": "home",
+      "url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault",
+      "http_status": 200,
+      "expected_content": [
+        "18.000000 GNOT",
+        "10.000000 GNOT",
+        "Webhook",
+        "Snapshot"
+      ],
+      "content_verified": true,
+      "sha256": "8e4c1b3ca1ca551ee639cf5176031a6b1522b29ca12c539ec5d82d9476445bb9"
+    },
+    {
+      "name": "bounty-1",
+      "url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:bounty/1",
+      "http_status": 200,
+      "expected_content": [
+        "PAID",
+        "10.000000 GNOT",
+        "Maintainer review",
+        "Review pull request"
+      ],
+      "content_verified": true,
+      "sha256": "d858de037c28f7682b37e5a9020f8b682c8e62f870bd1a246e68006beeacb3dc"
+    },
+    {
+      "name": "bounty-2",
+      "url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:bounty/2",
+      "http_status": 200,
+      "expected_content": [
+        "OPEN",
+        "12.000000 GNOT",
+        "Apply / submit PR",
+        "Top up escrow"
+      ],
+      "content_verified": true,
+      "sha256": "0a245380c897bbabdd63446e9e1398b19ac64c9d44584310d895d2364908fd69"
+    },
+    {
+      "name": "bounty-3",
+      "url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:bounty/3",
+      "http_status": 200,
+      "expected_content": [
+        "OPEN",
+        "6.000000 GNOT",
+        "Snapshot"
+      ],
+      "content_verified": true,
+      "sha256": "6bf44aec14e0ca4d4cb32814bea290dc211903464e4cfe78b1fba8234b4a1891"
+    },
+    {
+      "name": "leaderboard",
+      "url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:leaderboard",
+      "http_status": 200,
+      "expected_content": [
+        "g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu",
+        "10.000000 GNOT",
+        "5.0 / 5"
+      ],
+      "content_verified": true,
+      "sha256": "cd23253e66fa94e0346f6d63f27f376f644e92e8140536a3ba5ec706d42d1be5"
+    },
+    {
+      "name": "profile",
+      "url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:u/g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu",
+      "http_status": 200,
+      "expected_content": [
+        "Contributor profile",
+        "10.000000 GNOT",
+        "5.0 / 5"
+      ],
+      "content_verified": true,
+      "sha256": "be2e321b56d965941622b1c1a4396ceeb1bfeb9e7407cbc7b44816cf1c87783e"
+    },
+    {
+      "name": "tag-go",
+      "url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:?tag=go",
+      "http_status": 200,
+      "expected_content": [
+        "6.000000 GNOT",
+        "Snapshot",
+        "Tag:"
+      ],
+      "content_verified": true,
+      "sha256": "3e26df91e73ebb9783b29a6af0da5b88242be741c7fb4a6cdb752afcdddb9674"
+    }
+  ],
+  "source": [
+    {
+      "name": "taskvault.gno",
+      "sha256": "44e87a1dc631e19f772538092519b2db3979178edc795feda1f737b6a86a033c",
+      "deployed_matches_staged": true,
+      "normalization": "none"
+    },
+    {
+      "name": "render.gno",
+      "sha256": "be94dfa39a4abb63042de94f85194d24a5c00cb656b83e9041fb4f96b1e0d0ac",
+      "deployed_matches_staged": true,
+      "normalization": "none"
+    },
+    {
+      "name": "gnomod.toml",
+      "sha256": "90d2269768a6e1664dc4427a086a5320117464cae3591730909a8e9c2bd588ac",
+      "deployed_matches_staged": true,
+      "normalization": "Removed chain-appended [addpkg] deployment metadata only"
+    }
+  ],
+  "disclosure": "Both wallets are locally controlled testnet demo accounts. The supplied GitHub PR reference is not publicly accessible at verification time."
+}

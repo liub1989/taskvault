@@ -1,0 +1,56 @@
+[
+  {
+    "path": "chain/runtime/native.gno",
+    "sha256": "534187191cc9636625cc83e7b510ef3e3ccdab3644de4f93744a00bf48841507",
+    "matches_test_source": true,
+    "matches_release_example": true
+  },
+  {
+    "path": "chain/runtime/frame.gno",
+    "sha256": "2af15d2d286eecb4e893f485b1d6ba13fd9b23399109681df71dd25e151ace20",
+    "matches_test_source": true,
+    "matches_release_example": true
+  },
+  {
+    "path": "chain/runtime/unsafe/unsafe.gno",
+    "sha256": "1bb389cb46038537fb569af3d74e896ed30da39a3f9c2926c3178c73be243b51",
+    "matches_test_source": true,
+    "matches_release_example": true
+  },
+  {
+    "path": "chain/banker/banker.gno",
+    "sha256": "284866c09330453a6ce0695a2bf2e8296771c2321c2e7c97f4c73248a593647a",
+    "matches_test_source": true,
+    "matches_release_example": true
+  },
+  {
+    "path": "gno.land/p/nt/avl/v0/doc.gno",
+    "sha256": "313cb7a1d8f76d78ae48d519651f7fd480e9fa5ba86cb9213d07ee60379c6cb0",
+    "matches_test_source": true,
+    "matches_release_example": true
+  },
+  {
+    "path": "gno.land/p/nt/avl/v0/node.gno",
+    "sha256": "875424a21b6012f8f3a3dee8cdf55da3d7b0a01397cad0bd4f5e949764a7aed0",
+    "matches_test_source": true,
+    "matches_release_example": true
+  },
+  {
+    "path": "gno.land/p/nt/avl/v0/tree.gno",
+    "sha256": "a8afcf52627137da59c242274db64cd6826350a48b34b05e54a5cf7f593fbe9a",
+    "matches_test_source": true,
+    "matches_release_example": true
+  },
+  {
+    "path": "gno.land/p/moul/txlink/v0/txlink.gno",
+    "sha256": "9102c36381dc39ee0ba077929bb83395bef815955849fd84c191623f66e12bdd",
+    "matches_test_source": true,
+    "matches_release_example": true
+  },
+  {
+    "path": "gno.land/p/nt/markdown/sanitize/v0/sanitize.gno",
+    "sha256": "4f7dd4ab8666a1e73f21dde5e372fd9fb371e9f959af4adddaee224268d64cb4",
+    "matches_test_source": true,
+    "matches_release_example": false
+  }
+]

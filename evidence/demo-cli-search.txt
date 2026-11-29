@@ -1,0 +1,23 @@
+$ node mcp/cli.mjs search open go
+{
+  "items": [
+    {
+      "id": "3",
+      "title": "Build Onyx Testnet Indexer Snapshot Export for Contributor Analytics",
+      "repo": "https://github.com/liub1989/taskvault",
+      "issue": "https://github.com/liub1989/taskvault/blob/main/ROADMAP.md#indexer-snapshot-export",
+      "tags": "indexer,analytics,go",
+      "difficulty": "advanced",
+      "deadline_height": "1695075",
+      "status": "open",
+      "owner": "g17c2963j3y2w0rg77wslrakf4updw6qr2paerff",
+      "assigned": "",
+      "winner": "",
+      "escrow_ugnot": "6000000",
+      "funded_ugnot": "6000000",
+      "revision": "",
+      "applicants": []
+    }
+  ],
+  "next_after": "3"
+}

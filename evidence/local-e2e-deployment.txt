@@ -1,0 +1,2 @@
+Tested local realm: gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault
+PASS local signed-transaction E2E: create → top-up → MCP search → apply → assign → submit → revision → resubmit → payout → reputation; rejected payable DeliverTx rolls back native coins; unauthorized call, double payout and double refund rejected; escrow conservation verified; gnoweb paid filter rendered.

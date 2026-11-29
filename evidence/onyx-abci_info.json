@@ -1,0 +1,19 @@
+{
+  "jsonrpc": "2.0",
+  "id": "",
+  "result": {
+    "response": {
+      "ResponseBase": {
+        "Error": null,
+        "Data": "Z25vbGFuZA==",
+        "Events": null,
+        "Log": "",
+        "Info": ""
+      },
+      "ABCIVersion": "",
+      "AppVersion": "",
+      "LastBlockHeight": "1494200",
+      "LastBlockAppHash": "U6cr7KEe1+eP74uFpmfXHeEMHXIYLKRq6+yOqPBywow="
+    }
+  }
+}

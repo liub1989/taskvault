@@ -1,0 +1,20 @@
+{
+  "file": "demo/taskvault-demo.mp4",
+  "container": "MP4",
+  "video_codec": "H.264",
+  "pixel_format": "yuv420p",
+  "width": 1280,
+  "height": 720,
+  "frames_decoded": 2048,
+  "duration_seconds": 81.92,
+  "fps": 25,
+  "bytes": 2595882,
+  "megabytes_decimal": 2.596,
+  "sha256": "0d7b1872dc753b85df30828b006321c189f6b29f234b9ee98396156d748eaba5",
+  "full_decode_exit_code": 0,
+  "decode_errors": 0,
+  "fast_start": true,
+  "audio": "none; captioned walkthrough",
+  "validation_tool": "7.0.2-static",
+  "validation": "Header inspection plus full-frame software decode with FFmpeg; valid MP4 atom boundaries and fast-start order."
+}

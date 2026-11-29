@@ -1,0 +1,23 @@
+{
+  "msg": [
+    {
+      "@type": "/vm.m_call",
+      "caller": "g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu",
+      "send": "",
+      "max_deposit": "10000000ugnot",
+      "pkg_path": "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault",
+      "func": "ApplyOrSubmit",
+      "args": [
+        "2",
+        "",
+        "I will add webhook delivery with retries and tests."
+      ]
+    }
+  ],
+  "fee": {
+    "gas_wanted": "10000000",
+    "gas_fee": "1000000ugnot"
+  },
+  "signatures": null,
+  "memo": ""
+}

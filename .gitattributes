@@ -1,0 +1,5 @@
+# Preserve raw RPC/gnoweb/test captures, including their original whitespace.
+evidence/** -whitespace
+*.mp4 -text
+*.png -text
+*.jpg -text

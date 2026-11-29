@@ -1,0 +1,11 @@
+{
+  "code_submission_policy": "\"inert\"",
+  "inert_submission_charge": "\"\"",
+  "code_submitters": "null",
+  "storage_price": "\"100ugnot\"",
+  "default_deposit": "\"100000000ugnot\"",
+  "sysnames_pkgpath": "\"gno.land/r/sys/names\"",
+  "syscla_pkgpath": "\"gno.land/r/sys/cla\"",
+  "pkg_approvers": "[\"g1yaee4f2qt8yyzse54wq7r897ndupnvxcyl6adz\",\"g1m0rgan0rla00ygmdmp55f5m0unvsvknluyg2a4\",\"g1manfred47kzduec920z88wfr64ylksmdcedlf5\",\"g1ecsuj0q572jr0dhu29q9njtnmw03hyu7tyyvv6\",\"g19p3yzr3cuhzqa02j0ce6kzvyjqfzwemw3vam0x\",\"g1xnv893735y5ef0we0e8w3empa55lnvkfcmn3qs\",\"g1lnkytfqcjwllws63gvf0mv9yt04aswy4y9amhm\"]",
+  "run_submitters": "[\"g1aeddlftlfk27ret5rf750d7w5dume3kcsm8r8m\"]"
+}

@@ -1,0 +1,43 @@
+# Dependencies and caches
+node_modules/
+coverage/
+.cache/
+__pycache__/
+*.py[cod]
+.playwright/
+playwright-report/
+test-results/
+
+# Credentials and wallet material (wallets must stay outside this repository)
+.env
+.env.*
+!.env.example
+.gnokey*/
+.gnoland*/
+.config/
+secrets/
+wallets/
+*.pem
+*.key
+*.mnemonic
+*.seed
+*.keystore
+*.armor
+passphrase
+passphrase.*
+credentials.json
+
+# Temporary files and raw video; the final MP4 and verified evidence are tracked
+/tmp/
+/temp/
+/demo/.work/
+/demo/raw/
+*.webm
+*.tmp
+*.temp
+*.bak
+*.log
+*.swp
+*.swo
+.DS_Store
+Thumbs.db

@@ -1,0 +1,10 @@
+$ node mcp/cli.mjs stats
+{
+  "escrow_ugnot": "18000000",
+  "bank_balance_ugnot": "18000000",
+  "deposited_ugnot": "28000000",
+  "paid_ugnot": "10000000",
+  "refunded_ugnot": "0",
+  "completed": "1",
+  "bounties": "3"
+}

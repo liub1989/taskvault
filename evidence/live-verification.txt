@@ -1,0 +1,1 @@
+PASS: 12 transaction hashes matched block bytes and successful execution; 10 GNOT bank payout event; 7 live HTTP 200 pages; staged/live source identical.

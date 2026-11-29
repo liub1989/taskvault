@@ -1,0 +1,19 @@
+{
+  "jsonrpc": "2.0",
+  "id": "",
+  "result": {
+    "response": {
+      "ResponseBase": {
+        "Error": null,
+        "Data": "UkVBRE1FLm1kCmRvYy5nbm8KZ25vbW9kLnRvbWwKbm9kZS5nbm8Kbm9kZV90ZXN0Lmdubwp0cmVlLmdubwp0cmVlX3Rlc3QuZ25vCnpfMF9maWxldGVzdC5nbm8Kel8xX2ZpbGV0ZXN0Lmdubwp6XzJfZmlsZXRlc3QuZ25v",
+        "Events": null,
+        "Log": "",
+        "Info": ""
+      },
+      "Key": null,
+      "Value": null,
+      "Proof": null,
+      "Height": "0"
+    }
+  }
+}

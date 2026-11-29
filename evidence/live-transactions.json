@@ -1,0 +1,223 @@
+{
+  "chain_id": "onyx-1",
+  "rpc": "https://rpc.onyx.testnets.gno.land:443",
+  "realm": "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault",
+  "deployer": "g17c2963j3y2w0rg77wslrakf4updw6qr2paerff",
+  "contributor": "g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu",
+  "started_at": "2026-11-29T07:49:22.943Z",
+  "deployment": {
+    "hash_base64": "cczuKor4R0Y3v11WUq/suemxWrnZpWCy/0Jw+DALy4A=",
+    "height": "1494983"
+  },
+  "transactions": [
+    {
+      "label": "fund-contributor",
+      "signer": "taskvault-deployer",
+      "function": "bank.Send",
+      "args": [],
+      "send_ugnot": "3000000",
+      "gas_fee_ugnot": "100000",
+      "hash_base64": "ald64VirN5BykfB3JHr0uIEff+iU6niW+1ageTBeSgk=",
+      "hash_hex": "6A577AE158AB37907291F077247AF4B8811F7FE894EA7896FB56A079305E4A09",
+      "height": "1495076",
+      "gas_used": "1238010",
+      "confirmed_at": "2026-11-29T07:49:25.273Z"
+    },
+    {
+      "label": "bounty-1-create",
+      "signer": "taskvault-deployer",
+      "function": "CreateBounty",
+      "args": [
+        "Ship TaskVault MCP live realm integration and judge walkthrough",
+        "https://github.com/liub1989/taskvault",
+        "https://github.com/liub1989/taskvault#live-deployment",
+        "mcp,nodejs,testing",
+        "intermediate",
+        "1695075"
+      ],
+      "send_ugnot": "8000000",
+      "gas_fee_ugnot": "100000",
+      "hash_base64": "2g8u9mPoRi350LQpt2Y0fVhahXrHRiXIt1SuicEFyqY=",
+      "hash_hex": "DA0F2EF663E8462DF9D0B429B766347D585A857AC74625C8B754AE89C105CAA6",
+      "height": "1495077",
+      "gas_used": "8575967",
+      "confirmed_at": "2026-11-29T07:49:28.662Z"
+    },
+    {
+      "label": "bounty-1-top-up",
+      "signer": "taskvault-deployer",
+      "function": "AddFunding",
+      "args": [
+        "1"
+      ],
+      "send_ugnot": "2000000",
+      "gas_fee_ugnot": "100000",
+      "hash_base64": "z7KpLmFpa9xIfTN0ZTd+euZf4F8O6uo59H/EkzkXcZo=",
+      "hash_hex": "CFB2A92E61696BDC487D337465377E7AE65FE05F0EEAEA39F47FC4933917719A",
+      "height": "1495078",
+      "gas_used": "5713646",
+      "confirmed_at": "2026-11-29T07:49:32.031Z"
+    },
+    {
+      "label": "bounty-1-apply",
+      "signer": "taskvault-contributor",
+      "function": "ApplyOrSubmit",
+      "args": [
+        "1",
+        "",
+        "I will wire the CLI and MCP client to the deployed Onyx realm, add live query coverage, and document exact integer escrow and unsigned commands."
+      ],
+      "send_ugnot": "0",
+      "gas_fee_ugnot": "100000",
+      "hash_base64": "soxRaqWfDIBh+URRVGmcDjoL36bqH9tE1e3WHGeLYg8=",
+      "hash_hex": "B28C516AA59F0C8061F9445154699C0E3A0BDFA6EA1FDB44D5EDD61C678B620F",
+      "height": "1495079",
+      "gas_used": "6023401",
+      "confirmed_at": "2026-11-29T07:49:35.383Z"
+    },
+    {
+      "label": "bounty-1-assign",
+      "signer": "taskvault-deployer",
+      "function": "Assign",
+      "args": [
+        "1",
+        "g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu"
+      ],
+      "send_ugnot": "0",
+      "gas_fee_ugnot": "100000",
+      "hash_base64": "HidapJqyVPX29WB1q/xH3w7ow/DiaX4lQYTX9TybwTw=",
+      "hash_hex": "1E275AA49AB254F5F6F56075ABFC47DF0EE8C3F0E2697E254184D7F53C9BC13C",
+      "height": "1495080",
+      "gas_used": "6236251",
+      "confirmed_at": "2026-11-29T07:49:38.704Z"
+    },
+    {
+      "label": "bounty-1-submit",
+      "signer": "taskvault-contributor",
+      "function": "ApplyOrSubmit",
+      "args": [
+        "1",
+        "https://github.com/liub1989/taskvault/pull/1",
+        "Live RPC integration is ready for review: status, search, bounty detail, and read-only rendering. Repository publication is pending; this is the maintainer-specified PR reference."
+      ],
+      "send_ugnot": "0",
+      "gas_fee_ugnot": "100000",
+      "hash_base64": "tqnFqnadtPFQ0emwVDe/g+e85TdoxjCepNXu6SUlYtQ=",
+      "hash_hex": "B6A9C5AA769DB4F150D1E9B05437BF83E7BCE53768C6309EA4D5EEE9252562D4",
+      "height": "1495081",
+      "gas_used": "8123435",
+      "confirmed_at": "2026-11-29T07:49:42.037Z"
+    },
+    {
+      "label": "bounty-1-request-revision",
+      "signer": "taskvault-deployer",
+      "function": "RequestRevision",
+      "args": [
+        "1",
+        "Please assert the paid-state escrow is zero, preserve ugnot values as decimal strings, cover tag-filtered open search, and prove generated commands use broadcast=false before merging."
+      ],
+      "send_ugnot": "0",
+      "gas_fee_ugnot": "100000",
+      "hash_base64": "osqAUHnLYl4jUo/jDIxacSEwBCRkp6eOq9bbEGINxVY=",
+      "hash_hex": "A2CA805079CB625E23528FE30C8C5A712130042464A7A78EABD6DB10620DC556",
+      "height": "1495082",
+      "gas_used": "6199301",
+      "confirmed_at": "2026-11-29T07:49:45.752Z"
+    },
+    {
+      "label": "bounty-1-resubmit",
+      "signer": "taskvault-contributor",
+      "function": "ApplyOrSubmit",
+      "args": [
+        "1",
+        "https://github.com/liub1989/taskvault/pull/1",
+        "Addressed review: exact ugnot strings, zero-escrow paid state, tag-filter coverage, and unsigned command assertions. Local source and live test evidence are included in the submission pack; PR publication remains pending."
+      ],
+      "send_ugnot": "0",
+      "gas_fee_ugnot": "100000",
+      "hash_base64": "9XGRc6Q0oKpX23X6WP8fZwrZvdsiYvmPye4eCszrZpQ=",
+      "hash_hex": "F5719173A434A0AA57DB75FA58FF1F670AD9BDDB2262F98FC9EE1E0ACCEB6694",
+      "height": "1495083",
+      "gas_used": "8193146",
+      "confirmed_at": "2026-11-29T07:49:49.168Z"
+    },
+    {
+      "label": "bounty-1-approve-payout",
+      "signer": "taskvault-deployer",
+      "function": "ApproveAndPayout",
+      "args": [
+        "1",
+        "5"
+      ],
+      "send_ugnot": "0",
+      "gas_fee_ugnot": "100000",
+      "hash_base64": "j113zgvBQEJjEbAThxhFyHcV9M990tkUNSjVjGPwIlg=",
+      "hash_hex": "8F5D77CE0BC140426311B013871845C87715F4CF7DD2D9143528D58C63F02258",
+      "height": "1495084",
+      "gas_used": "8635222",
+      "confirmed_at": "2026-11-29T07:49:52.626Z"
+    },
+    {
+      "label": "bounty-2-create",
+      "signer": "taskvault-deployer",
+      "function": "CreateBounty",
+      "args": [
+        "Add Webhook & Telegram Alerting to TaskVault MCP Server",
+        "https://github.com/liub1989/taskvault",
+        "https://github.com/liub1989/taskvault/blob/main/ROADMAP.md#webhook--telegram-alerting",
+        "mcp,nodejs,alerts",
+        "intermediate",
+        "1695075"
+      ],
+      "send_ugnot": "12000000",
+      "gas_fee_ugnot": "100000",
+      "hash_base64": "n5TlZJCSCHjIM0OiVIk/9U+dV8ddY/mjG+BsxzVUO7s=",
+      "hash_hex": "9F94E56490920878C83343A254893FF54F9D57C75D63F9A31BE06CC735543BBB",
+      "height": "1495116",
+      "gas_used": "9846255",
+      "confirmed_at": "2026-11-29T07:51:46.862Z"
+    },
+    {
+      "label": "bounty-3-create",
+      "signer": "taskvault-deployer",
+      "function": "CreateBounty",
+      "args": [
+        "Build Onyx Testnet Indexer Snapshot Export for Contributor Analytics",
+        "https://github.com/liub1989/taskvault",
+        "https://github.com/liub1989/taskvault/blob/main/ROADMAP.md#indexer-snapshot-export",
+        "indexer,analytics,go",
+        "advanced",
+        "1695075"
+      ],
+      "send_ugnot": "6000000",
+      "gas_fee_ugnot": "200000",
+      "hash_base64": "n1O1na10RclEhbFDjU9ZemfWjO6mbTAz6SPInVmimbM=",
+      "hash_hex": "9F53B59DAD7445C94485B1438D4F597A67D68CEEA66D3033E923C89D59A299B3",
+      "height": "1495134",
+      "gas_used": "11427286",
+      "confirmed_at": "2026-11-29T07:52:47.466Z"
+    }
+  ],
+  "balances_before": {
+    "deployer_ugnot": "94377200",
+    "contributor_ugnot": "0"
+  },
+  "deadline_height": "1695075",
+  "payout_balance_before_ugnot": "2371400",
+  "payout_balance_after_ugnot": "12371400",
+  "stats": {
+    "escrow_ugnot": "18000000",
+    "bank_balance_ugnot": "18000000",
+    "deposited_ugnot": "28000000",
+    "paid_ugnot": "10000000",
+    "refunded_ugnot": "0",
+    "completed": "1",
+    "bounties": "3"
+  },
+  "balances_after": {
+    "deployer_ugnot": "60055100",
+    "contributor_ugnot": "12371400"
+  },
+  "payout_delta_ugnot": "10000000",
+  "completed_at": "2026-11-29T07:52:47.886Z"
+}

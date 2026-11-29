@@ -1,0 +1,23 @@
+{
+  "id": "1",
+  "title": "Ship TaskVault MCP live realm integration and judge walkthrough",
+  "repo": "https://github.com/liub1989/taskvault",
+  "issue": "https://github.com/liub1989/taskvault#live-deployment",
+  "tags": "mcp,nodejs,testing",
+  "difficulty": "intermediate",
+  "deadline_height": "1695075",
+  "status": "paid",
+  "owner": "g17c2963j3y2w0rg77wslrakf4updw6qr2paerff",
+  "assigned": "g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu",
+  "winner": "g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu",
+  "escrow_ugnot": "0",
+  "funded_ugnot": "10000000",
+  "revision": "Please assert the paid-state escrow is zero, preserve ugnot values as decimal strings, cover tag-filtered open search, and prove generated commands use broadcast=false before merging.",
+  "applicants": [
+    {
+      "address": "g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu",
+      "pr": "https://github.com/liub1989/taskvault/pull/1",
+      "note": "Addressed review: exact ugnot strings, zero-escrow paid state, tag-filter coverage, and unsigned command assertions. Local source and live test evidence are included in the submission pack; PR publication remains pending."
+    }
+  ]
+}

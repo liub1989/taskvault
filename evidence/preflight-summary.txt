@@ -1,0 +1,51 @@
+{
+  "checked_at": "2026-11-29T08:01:16.367Z",
+  "rpc": "https://rpc.onyx.testnets.gno.land/",
+  "chain_id": "onyx-1",
+  "height": "1495279",
+  "release": "v1.8.0-rc.1",
+  "synced": true,
+  "public_deployer": "g17c2963j3y2w0rg77wslrakf4updw6qr2paerff",
+  "account_exists": true,
+  "account": {
+    "BaseAccount": {
+      "address": "g17c2963j3y2w0rg77wslrakf4updw6qr2paerff",
+      "coins": "60055100ugnot",
+      "public_key": {
+        "@type": "/tm.PubKeySecp256k1",
+        "value": "AwmQTBd+yw2ml7ZkXENINiHyY6rypK5m6tsdgATLuB/p"
+      },
+      "account_number": "3283",
+      "sequence": "9"
+    },
+    "attributes": "0"
+  },
+  "funded": true,
+  "personal_namespace_authorized": true,
+  "named_namespace_authorized": false,
+  "planned_realm": "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault",
+  "package_metadata": {
+    "path": "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault",
+    "status": "live",
+    "creator": "g17c2963j3y2w0rg77wslrakf4updw6qr2paerff",
+    "height": 1494983,
+    "max_deposit": "90000000ugnot"
+  },
+  "chain_parameters": {
+    "code_submission_policy": "inert",
+    "pkg_approvers": [
+      "g1yaee4f2qt8yyzse54wq7r897ndupnvxcyl6adz",
+      "g1m0rgan0rla00ygmdmp55f5m0unvsvknluyg2a4",
+      "g1manfred47kzduec920z88wfr64ylksmdcedlf5",
+      "g1ecsuj0q572jr0dhu29q9njtnmw03hyu7tyyvv6",
+      "g19p3yzr3cuhzqa02j0ce6kzvyjqfzwemw3vam0x",
+      "g1xnv893735y5ef0we0e8w3empa55lnvkfcmn3qs",
+      "g1lnkytfqcjwllws63gvf0mv9yt04aswy4y9amhm"
+    ],
+    "storage_price": "100ugnot",
+    "default_deposit": "100000000ugnot",
+    "inert_submission_charge": ""
+  },
+  "requires_package_approver": true,
+  "cla_render": "# Contributor License Agreement (CLA)\nA Contributor License Agreement (CLA) must be signed before deploying packages.\n\nThe Agreement governs Contributions uploaded, published, or made available for execution on the Gno.land blockchain network, and the related software and repositories used to publish such Contributions.\n\n---\n## Status\n**CLA enforcement is currently DISABLED.**\n\nAll package deployments are allowed.\n\n"
+}

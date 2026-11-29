@@ -1,0 +1,27 @@
+{
+  "go_version": "go version go1.27.4 linux/arm64",
+  "host_arch": "aarch64",
+  "go_archive_sha256": "3392582988a273a87ab5043ee1b2c9c17a2c3c00580bf9326c47a2e0aaaeac92",
+  "gno_source": "/home/opc/.local/share/taskvault/gno",
+  "source_commit": "fc79041f4cd1a7b3ed4b316dc5ac14162eb78730",
+  "gno": {
+    "version": "gno version: v1.8.0-rc.1",
+    "sha256": "98cd6dcc7f73fe5c91e219efc1642ccb0c18e97a3bef4e9be107c19e7f6f5fd3",
+    "vcs_metadata": [
+      "build\tvcs=git",
+      "build\tvcs.revision=fc79041f4cd1a7b3ed4b316dc5ac14162eb78730",
+      "build\tvcs.time=2026-11-17T09:46:02Z",
+      "build\tvcs.modified=false"
+    ]
+  },
+  "gnokey": {
+    "version": "gnokey version: v1.8.0-rc.1",
+    "sha256": "ff982734c1d8d54ef14cacb1a0f0fd01b1a08c36a67cf9bb5ed2793573329935",
+    "vcs_metadata": [
+      "build\tvcs=git",
+      "build\tvcs.revision=fc79041f4cd1a7b3ed4b316dc5ac14162eb78730",
+      "build\tvcs.time=2026-11-17T09:46:02Z",
+      "build\tvcs.modified=false"
+    ]
+  }
+}

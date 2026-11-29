@@ -1,0 +1,11 @@
+{
+  "name": "taskvault-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only TaskVault RPC tools and transaction command builder",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "bin": { "taskvault-cli": "cli.mjs", "taskvault-mcp": "server.mjs" },
+  "scripts": { "test": "node --test test/*.test.mjs", "test:live": "node --test test/live.mjs", "start": "node server.mjs" },
+  "license": "MIT"
+}

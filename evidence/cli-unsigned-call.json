@@ -1,0 +1,40 @@
+{
+  "command": "gnokey 'maketx' 'call' '-broadcast=false' '-chainid' 'onyx-1' '-remote' 'https://rpc.onyx.testnets.gno.land/' '-home' \"$HOME\"/'.gnokey_taskvault' '-pkgpath' 'gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault' '-func' 'ApplyOrSubmit' '-gas-wanted' '10000000' '-gas-fee' '1000000ugnot' '-max-deposit' '10000000ugnot' '-args' '2' '-args' '' '-args' 'I will add webhook delivery with retries and tests.' 'taskvault-contributor'",
+  "argv": [
+    "gnokey",
+    "maketx",
+    "call",
+    "-broadcast=false",
+    "-chainid",
+    "onyx-1",
+    "-remote",
+    "https://rpc.onyx.testnets.gno.land/",
+    "-home",
+    "~/.gnokey_taskvault",
+    "-pkgpath",
+    "gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault",
+    "-func",
+    "ApplyOrSubmit",
+    "-gas-wanted",
+    "10000000",
+    "-gas-fee",
+    "1000000ugnot",
+    "-max-deposit",
+    "10000000ugnot",
+    "-args",
+    "2",
+    "-args",
+    "",
+    "-args",
+    "I will add webhook delivery with retries and tests.",
+    "taskvault-contributor"
+  ],
+  "mode": "unsigned",
+  "function": "ApplyOrSubmit",
+  "argumentNames": [
+    "id",
+    "prURL",
+    "note"
+  ],
+  "send_ugnot": "0"
+}
