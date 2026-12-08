@@ -1,57 +1,110 @@
 {
-  "captured_at": "2026-11-29T07:59:13Z",
+  "captured_at": "2026-12-08T01:11:09Z",
   "browser": "Chromium 148.0.7778.0",
   "viewport": {
     "width": 1280,
     "height": 720
   },
-  "duration_target_seconds": 82,
-  "recorded_seconds": 82.021,
+  "recorded_seconds": 97.2,
+  "initial_trim_seconds": 0.04,
+  "narration": {
+    "provider": "MiniMax",
+    "model": "speech-02-hd",
+    "voice_id": "English_Insightful_Speaker",
+    "speed": 1.08,
+    "language": "en",
+    "clips": 9
+  },
   "scenes": [
     {
       "scene": "Title",
+      "clip": "01-title",
+      "tts_seconds": 7.16,
       "start_seconds": 0.0,
-      "live_url": null
+      "ready_seconds": 0.018,
+      "live_url": null,
+      "audio_start_seconds": 0.168,
+      "audio_end_seconds": 7.328
     },
     {
       "scene": "Live dashboard",
-      "start_seconds": 6.002,
-      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault"
+      "clip": "02-dashboard",
+      "tts_seconds": 11.16,
+      "start_seconds": 7.88,
+      "ready_seconds": 9.837,
+      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault",
+      "audio_start_seconds": 9.987,
+      "audio_end_seconds": 21.147
     },
     {
       "scene": "Paid lifecycle",
-      "start_seconds": 18.005,
-      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:bounty/1"
+      "clip": "03-bounty1",
+      "tts_seconds": 11.77,
+      "start_seconds": 21.702,
+      "ready_seconds": 23.958,
+      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:bounty/1",
+      "audio_start_seconds": 24.108,
+      "audio_end_seconds": 35.878
     },
     {
       "scene": "Open funded bounty",
-      "start_seconds": 33.006,
-      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:bounty/2"
+      "clip": "04-bounty2",
+      "tts_seconds": 7.34,
+      "start_seconds": 36.429,
+      "ready_seconds": 38.442,
+      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:bounty/2",
+      "audio_start_seconds": 38.592,
+      "audio_end_seconds": 45.932
     },
     {
       "scene": "Live txlink form",
-      "start_seconds": 43.007,
-      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault$help&func=ApplyOrSubmit&id=2"
+      "clip": "05-txlink",
+      "tts_seconds": 8.5,
+      "start_seconds": 46.484,
+      "ready_seconds": 47.52,
+      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault$help&func=ApplyOrSubmit&id=2",
+      "audio_start_seconds": 47.67,
+      "audio_end_seconds": 56.17
     },
     {
       "scene": "Leaderboard",
-      "start_seconds": 48.011,
-      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:leaderboard"
+      "clip": "06a-leaderboard",
+      "tts_seconds": 6.08,
+      "start_seconds": 56.721,
+      "ready_seconds": 57.687,
+      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:leaderboard",
+      "audio_start_seconds": 57.837,
+      "audio_end_seconds": 63.917
     },
     {
       "scene": "Contributor profile",
-      "start_seconds": 55.012,
-      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:u/g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu"
+      "clip": "06b-profile",
+      "tts_seconds": 5.94,
+      "start_seconds": 64.468,
+      "ready_seconds": 65.472,
+      "live_url": "https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:u/g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu",
+      "audio_start_seconds": 65.622,
+      "audio_end_seconds": 71.562
     },
     {
       "scene": "Real test and live CLI outputs",
-      "start_seconds": 63.017,
-      "live_url": null
+      "clip": "07-tests-cli",
+      "tts_seconds": 13.03,
+      "start_seconds": 72.112,
+      "ready_seconds": 72.126,
+      "live_url": null,
+      "audio_start_seconds": 72.276,
+      "audio_end_seconds": 85.306
     },
     {
       "scene": "Closing links",
-      "start_seconds": 75.019,
-      "live_url": null
+      "clip": "08-closing",
+      "tts_seconds": 10.69,
+      "start_seconds": 85.862,
+      "ready_seconds": 85.871,
+      "live_url": null,
+      "audio_start_seconds": 86.021,
+      "audio_end_seconds": 96.711
     }
   ],
   "realm_tests_passed": 19,
@@ -67,8 +120,8 @@
   },
   "cli_stats_sha256": "0f0d281625f388e58cb6e9e8372afcec18e888aa2658ec8084d4d2a9ca885919",
   "realm_test_log_sha256": "bdcf779199045c1342eec689d1fd7b4fe2e4f994a4c3d6a46b54c735651aa655",
-  "live_test_log_sha256": "71d19d66e1226e17a939cd7d92d82ce61d9ceeb35388dd211a71e6df88bbfd83",
-  "video_bytes": 2595882,
-  "video_sha256": "0d7b1872dc753b85df30828b006321c189f6b29f234b9ee98396156d748eaba5",
-  "editorial_notes": "Title/closing and terminal cards are rendered HTML; terminal output is captured from real commands. Browser sections navigate the actual HTTPS site at 90% zoom with editorial bottom captions. No on-chain values are replaced. No narration or soundtrack. Both demo wallets are project-operated; public GitHub publication is pending."
+  "live_test_log_sha256": "0ffe2df8bc64ae9fc4195fd66da292e477bb3abede9c8a7205938cc51dc6c108",
+  "video_bytes": 4240843,
+  "video_sha256": "43d302c5dcdfc6a1b9978120b0c0e17cb291b6804e1b875a51eb8c60eef2f2fa",
+  "editorial_notes": "Title/closing and terminal cards are rendered HTML; terminal output is captured from real commands. Browser sections navigate the actual HTTPS site at 90% zoom with editorial bottom captions (1/6 to 6/6). No on-chain values are replaced. English voiceover narration is synthesized with MiniMax speech-02-hd (English_Insightful_Speaker, 1.08x) and time-aligned to each recorded scene. Both demo wallets are project-operated; source code is published MIT-licensed at https://github.com/liub1989/taskvault."
 }

@@ -6,6 +6,14 @@ TaskVault is an independent bounty escrow realm for Gno.land, with a zero-JavaSc
 
 Built for the **Gnome Tavern Hackathon on DoraHacks**, deadline **December 18, 2026**. TaskVault has no official affiliation with Gno.land or the organizers.
 
+## 30-Second Judge Quickstart
+
+| Check | Direct link / verification |
+| --- | --- |
+| **Live Onyx Realm** | [Open TaskVault on `onyx-1`](https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault) — **18 GNOT** locked in native escrow, **10 GNOT** paid atomically, **1** verified completion |
+| **Voiced Demo Video** | [Watch 97-second English walkthrough (MP4)](https://cdn.jsdelivr.net/gh/liub1989/taskvault@main/demo/taskvault-demo.mp4) · [Local file](demo/taskvault-demo.mp4) — 720p H.264 + AAC narration covering live dashboard, paid lifecycle, `txlink`, leaderboard, and CLI/MCP |
+| **Test Verification** | **19/19** Gno realm tests (`gno test -v ./r/taskvault`) · **11/11** Node CLI/MCP unit tests (`npm test --prefix mcp`) · **14/14** live Onyx RPC & HTTP checks captured at seeding (`evidence/mcp-live-tests.txt`) · live check: `node mcp/cli.mjs stats` |
+
 ## What works
 
 - Native GNOT escrow, funded at creation and topped up while open.
@@ -64,7 +72,7 @@ A selected applicant who already supplied a PR moves directly from `open` to `su
 | Leaderboard | [Builders who ship](https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:leaderboard) — 1 completion, 10 GNOT, 5/5 |
 | Contributor | [Public profile](https://onyx.testnets.gno.land/r/g17c2963j3y2w0rg77wslrakf4updw6qr2paerff/taskvault:u/g1wg0w2feqxas0uam0x7pdf2u2y9yvweh430j8xu) |
 | Repository | https://github.com/liub1989/taskvault |
-| Demo video | [82-second walkthrough](demo/taskvault-demo.mp4) |
+| Demo video | [97-second voiced walkthrough](https://cdn.jsdelivr.net/gh/liub1989/taskvault@main/demo/taskvault-demo.mp4) ([repo MP4](demo/taskvault-demo.mp4)) |
 
 | Deployment item | Value |
 | --- | --- |

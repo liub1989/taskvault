@@ -5,16 +5,16 @@
   "pixel_format": "yuv420p",
   "width": 1280,
   "height": 720,
-  "frames_decoded": 2048,
-  "duration_seconds": 81.92,
+  "frames_decoded": 2430,
+  "duration_seconds": 97.2,
   "fps": 25,
-  "bytes": 2595882,
-  "megabytes_decimal": 2.596,
-  "sha256": "0d7b1872dc753b85df30828b006321c189f6b29f234b9ee98396156d748eaba5",
+  "bytes": 4240843,
+  "megabytes_decimal": 4.241,
+  "sha256": "43d302c5dcdfc6a1b9978120b0c0e17cb291b6804e1b875a51eb8c60eef2f2fa",
   "full_decode_exit_code": 0,
   "decode_errors": 0,
   "fast_start": true,
-  "audio": "none; captioned walkthrough",
+  "audio": "AAC-LC 128k 44100Hz stereo; English narration (MiniMax speech-02-hd)",
   "validation_tool": "7.0.2-static",
-  "validation": "Header inspection plus full-frame software decode with FFmpeg; valid MP4 atom boundaries and fast-start order."
+  "validation": "Header inspection plus full-frame video and audio software decode with FFmpeg; valid MP4 atom boundaries and fast-start order."
 }
